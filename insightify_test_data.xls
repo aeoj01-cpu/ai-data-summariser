@@ -1,0 +1,11 @@
+Product,Category,Sales,Profit,Region
+A,Food,100,20,North
+B,Tech,150,40,South
+C,Food,90,10,East
+D,Tech,200,60,West
+E,Clothing,120,30,North
+F,Clothing,130,25,South
+G,Food,80,15,East
+H,Tech,210,70,West
+I,Clothing,140,35,North
+J,Food,110,18,East
